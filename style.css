@@ -1,0 +1,68 @@
+
+	body{font-family: Arial, sans-serif;
+    background-color: #FFFFE0;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+	box-shadow: 0 10px 10px rgba(0,0,0,0.5);}
+	h1, h2, h3 {
+	background-color: #FFFFE0;
+    color: #808080;
+    text-align: center;
+	box-shadow: 0 10px 10px rgba(0,0,0,0.5);}
+	p {
+    line-height: 1.6;
+    font-size: 16px;
+    margin-bottom: 15px;}
+img {
+    display: block;
+    margin: 20px auto;
+    max-width: 80%;
+    border-radius: 69px;
+    box-shadow: 0 15px 16px rgba(0,0,0,0.5);
+	}
+.container {
+    max-width: 800px;
+    margin: auto;
+    background: #C0C0C0;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 15px 15px rgba(0,0,0,0.1);}
+	.card{
+ width: 300px;
+ padding: 20px;
+ background: #FFFFE0;
+ border-radius: 12px;
+ box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+ transition: 0.3s;
+}
+.card:hover {
+ transform: scale(1.05);
+ box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+.badge {
+ position: absolute;
+ top: -10px;
+ right: -10px;
+ background: crimson;
+ color: white;
+ padding: 5px 10px;
+ font-size: 12px;
+ border-radius: 20px;
+}
+.divider {
+ width: 80%;
+ height: 4px;
+ margin: 40px auto;
+ background: linear-gradient(to right, #00c6ff, #0072ff);
+}
+.image-box { position: relative; }
+.overlay {
+ position: absolute;
+ inset: 0;
+ background: rgba(0,0,0,0.6);
+ color: white;
+ opacity: 0;
+ transition: 0.3s;
+}
+.image-box:hover .overlay { opacity: 1; }
